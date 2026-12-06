@@ -9,7 +9,7 @@ terraform {
 
     hcloud = {
       source  = "hetznercloud/hcloud"
-      version = "1.70.2"
+      version = "1.71.0"
     }
 
     random = {
@@ -24,7 +24,7 @@ terraform {
 
     vultr = {
       source  = "vultr/vultr"
-      version = "2.33.2"
+      version = "2.34.0"
     }
   }
 }

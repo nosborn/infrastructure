@@ -45,8 +45,8 @@ resource "vultr_firewall_rule" "tcp_v6" {
 }
 
 resource "vultr_ssh_key" "main" {
-  name    = "20240617"
-  ssh_key = trimspace(file("~/.ssh/id_ed25519-vultr-20240617.pub"))
+  name    = "20261206"
+  ssh_key = trimspace(file("~/.ssh/id_ecdsa.pub"))
 }
 
 data "vultr_os" "debian_13" {
